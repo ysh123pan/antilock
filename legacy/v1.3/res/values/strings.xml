@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">锁机防护</string>
+    <string name="acc_desc">用于演示「无障碍锁机弹窗」，以及在被锁时保持窗口置顶。只在演示时使用。</string>
+</resources>
