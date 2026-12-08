@@ -1,0 +1,17 @@
+# 构建产物
+build/
+*.apk
+*.apk.idsig
+*.zip
+
+# 视频与逐帧渲染中间产物（体积过大，不进 git）
+deep/
+video/
+term/
+capture_*.py
+*.wav
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+*.swp
